@@ -3,190 +3,460 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- EDIT: Update these when changing your professional positioning. -->
-  <title>Wisdom David — AWS Solutions Architect | Cloud &amp; DevOps Engineer</title>
-  <meta name="description" content="Wisdom David — AWS Solutions Architect with hands-on Cloud and DevOps engineering experience. Terraform, ECS Fargate, CI/CD, observability, and serverless solutions.">
-  <meta name="theme-color" content="#132339">
+  <title>Wisdom David · Solutions Architect · AWS &amp; DevOps · QA Automation</title>
+  <meta name="description" content="Wisdom David: Solutions Architect at ALLUVIUM with hands-on AWS and DevOps experience, extending into QA automation. Requirements into architecture, automated delivery, built-in security and tested reliability.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wisdom David · Solutions Architect">
+  <meta property="og:description" content="Solutions Architect · AWS &amp; DevOps · QA Automation. Requirements into architecture, automated delivery, built-in security and tested reliability.">
+  <meta property="og:url" content="https://wisdomdavidtech.github.io/Portfolio/">
+  <meta property="og:image" content="https://wisdomdavidtech.github.io/Portfolio/assets/profile.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="design.css">
-  <script src="script.js" defer></script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="wordmark" href="#" aria-label="Wisdom David home"><span class="monogram">wd<span>.</span></span><span>Wisdom David</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <span aria-hidden="true">+</span></button>
-    <nav id="navigation" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#work">Selected work</a><a href="#credentials">Credentials</a><a class="nav-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
-    </nav>
+
+  <header class="nav" id="top">
+    <div class="nav-in">
+      <a class="logo" href="#top" aria-label="Wisdom David, back to top">
+        <svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 8l-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5" opacity=".6"/><path d="m3 16 9 5 9-5" opacity=".35"/></svg>
+        <span>Wisdom David</span>
+      </a>
+      <nav class="links" id="nav-links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-end">
+        <a class="btn btn-glass btn-sm" href="assets/wisdom-david-cv.pdf" download>Download CV</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only">Open menu</span><span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
   </header>
+
   <main id="main">
-    <section class="hero container" aria-labelledby="hero-heading">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> WISDOM DAVID / AWS SOLUTIONS ARCHITECT</p>
-        <h1 id="hero-heading">Thoughtful design.<br>Reliable delivery.<br><span>That’s my focus.</span></h1>
-        <p class="hero-description">I’m Wisdom David, an AWS Solutions Architect and Cloud &amp; DevOps Engineer. I connect solution design with hands-on delivery—from secure AWS infrastructure to automated deployments and observability.</p>
-        <div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="text-link" href="assets/wisdom-david-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
-        <div class="hero-socials" aria-label="Professional profiles"><a href="https://github.com/wisdomdavidtech">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/wisdom-david-a96471435/">LinkedIn <span aria-hidden="true">↗</span></a><span>Lagos, Nigeria</span></div>
-      </div>
-      <figure class="hero-portrait">
-        <div class="portrait-grid" aria-hidden="true"></div>
-        <!-- PHOTO: Replace assets/profile.jpg to change this portrait. -->
-        <img src="assets/profile.jpg" alt="Wisdom David, AWS Solutions Architect and Cloud &amp; DevOps Engineer" width="600" height="600" fetchpriority="high">
-        <span class="portrait-corner" aria-hidden="true">WD / 01</span>
-        <figcaption><span class="portrait-kicker">THE PERSON BEHIND THE SYSTEMS</span><strong>Wisdom David<span>↗</span></strong><span>Lagos, Nigeria · Cloud &amp; DevOps Engineer</span></figcaption>
-        <div class="portrait-tag"><span aria-hidden="true">◇</span> Design. Automate. Observe.</div>
-      </figure>
-    </section>
-    <div class="credential-ribbon"><div class="container">
-      <p>PROFESSIONAL<br><strong>CREDENTIALS</strong></p>
-      <a href="#credentials"><img src="assets/aws-saa.png" alt="" width="672" height="352"><span>AWS Solutions Architect<small>Associate</small></span></a>
-      <a href="#credentials"><img src="assets/kcna.png" alt="" width="672" height="352"><span>Kubernetes &amp; Cloud Native<small>Associate · KCNA</small></span></a>
-      <a href="#credentials"><img src="assets/aws-cp.png" alt="" width="672" height="352"><span>AWS Cloud Practitioner<small>Foundational</small></span></a>
-    </div></div>
-    <section id="about" class="section container about" aria-labelledby="about-title">
-      <figure class="architecture-art" aria-labelledby="diagram-caption">
-        <div class="art-top"><span>THE ARCHITECTURE MINDSET</span><span aria-hidden="true">↗</span></div>
-        <div class="diagram">
-          <div class="diagram-node input"><span class="node-icon" aria-hidden="true">◎</span><div><small>START WITH WHY</small><strong>Business requirements</strong></div></div>
-          <div class="connector" aria-hidden="true"></div>
-          <div class="design-boundary"><span class="boundary-label">DESIGN FOR THE CONSTRAINTS</span><div class="diagram-node solution"><span class="node-icon" aria-hidden="true">◇</span><div><small>TRANSLATE INTO HOW</small><strong>Cloud solution design</strong></div></div><div class="branch-line" aria-hidden="true"></div><div class="principles"><span>Security</span><span>Reliability</span><span>Cost</span></div></div>
-          <div class="connector" aria-hidden="true"></div><div class="diagram-node output"><span class="node-icon" aria-hidden="true">↗</span><div><small>CONNECT DESIGN TO DELIVERY</small><strong>Delivery &amp; operational visibility</strong></div></div>
-        </div>
-        <figcaption id="diagram-caption"><span class="status-dot"></span> An approach connecting business needs, design, and delivery.</figcaption>
-      </figure>
-      <div>
-        <p class="eyebrow">01 / ABOUT ME</p>
-        <h2 id="about-title">Architecture grounded<br> in implementation.</h2>
-        <p class="lead">I bring cloud engineering experience to the decisions behind a solution.</p>
-        <p>At ALLUVIUM, I work as an AWS Cloud/DevOps Engineer, building infrastructure, automating container deployments, and implementing monitoring and security checks. That practical experience informs how I approach reliability, maintainability, and delivery.</p>
-        <p>My primary focus is AWS solutions architecture: understanding business needs, evaluating trade-offs, and designing secure, cost-conscious systems. DevOps is a complementary strength—the ability to turn a design into repeatable infrastructure and observable services.</p>
-        <p>My background in ICT instruction and robotics mentoring also shapes how I communicate technical ideas and work with others.</p>
-        <a class="text-link" href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
-      </div>
-    </section>
-    <section id="focus" class="section focus-section" aria-labelledby="focus-title">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">02 / ARCHITECTURE &amp; DELIVERY</p><h2 id="focus-title">Design the solution.<br> Make it repeatable.</h2></div>
-          <p>Solutions architecture leads my work. Cloud and DevOps engineering connect the design to implementation and operations.</p>
-        </div>
-        <div class="focus-grid">
-          <article><span class="number">01</span><h3>Design with context</h3><p>Translate requirements into AWS architecture, weighing security, availability, scalability, and cost.</p><span class="mini-label">SOLUTIONS ARCHITECTURE</span></article>
-          <article><span class="number">02</span><h3>Automate delivery</h3><p>Use Terraform, container services, and CI/CD pipelines to make infrastructure and deployments repeatable.</p><span class="mini-label">CLOUD &amp; DEVOPS ENGINEERING</span></article>
-          <article><span class="number">03</span><h3>Build operational visibility</h3><p>Connect dashboards, alerting, stress testing, and security checks to the way systems are maintained.</p><span class="mini-label">OBSERVABILITY &amp; SECURITY</span></article>
-        </div>
-      </div>
-    </section>
-    <section id="work" class="section container" aria-labelledby="work-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">03 / SELECTED ENGINEERING WORK</p><h2 id="work-title">Architecture decisions.<br> Practical implementation.</h2></div>
-        <p>Selected work from my AWS Cloud/DevOps engineering role at ALLUVIUM.</p>
-      </div>
-      <!-- PROJECTS: These local SVGs are simplified CV-based illustrations, not deployment evidence. Replace with approved original diagrams/screenshots when available. Add repository URLs only for actual public repositories. -->
-      <article class="project">
-        <div class="project-visual">
-          <!-- IMAGE: Replace assets/ecs-delivery.svg with assets/ecs-architecture.webp and update alt. -->
-          <img src="assets/ecs-delivery.svg" alt="Simplified illustration of the GitHub Actions, ECR, ECS Fargate and Terraform toolchain" width="1000" height="720" loading="lazy">
-          <span class="visual-label">01 / CONTAINER DELIVERY</span>
-        </div>
-        <div class="project-copy">
-          <p class="eyebrow">TERRAFORM · ECS FARGATE · ECR · GITHUB ACTIONS</p>
-          <h3>Automated container deployments on AWS</h3>
-          <p>Automated container deployments to Amazon ECS Fargate using Terraform, Amazon ECR, and GitHub Actions, reducing manual deployment effort.</p>
-          <dl class="project-facts"><div><dt>Context</dt><dd>Professional work · ALLUVIUM</dd></div><div><dt>Focus</dt><dd>Infrastructure as Code, container delivery, and CI/CD automation.</dd></div></dl>
-          <details><summary>Explore the implementation <span aria-hidden="true">+</span></summary>
-            <div class="detail-body"><h4>Infrastructure and delivery</h4><p>Used Terraform alongside ECS Fargate and ECR, with GitHub Actions to automate container deployments.</p><h4>Operational value</h4><p>Implemented scalable CI/CD pipelines to reduce manual deployment effort and make container delivery repeatable.</p></div>
-          </details>
-        </div>
-      </article>
-      <div class="work-grid">
-        <article class="work-card">
-          <!-- IMAGE: Replace with assets/monitoring-dashboard.webp. Keep a descriptive alt. -->
-          <img src="assets/monitoring.svg" alt="Illustrative overview of the monitoring tools deployed on EC2 with Docker Compose" width="1000" height="720" loading="lazy">
-          <div class="work-card-body"><p class="mini-label">02 / OBSERVABILITY</p><h3>Containerized monitoring on EC2</h3><p>Designed and deployed Prometheus, Grafana, cAdvisor, and Node Exporter on AWS EC2 using Docker Compose.</p><details><summary>View scope <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Built Grafana dashboards and Alertmanager rules for real-time monitoring. Used stress testing to validate alert thresholds and improve system reliability.</p></div></details><p class="stack">EC2 · Docker Compose · Prometheus · Grafana</p></div>
-        </article>
-        <article class="work-card">
-          <!-- IMAGE: Replace with assets/serverless-migration.webp. -->
-          <img src="assets/serverless.svg" alt="Illustration of the Lambda, S3 and DynamoDB components used for Slack data migration" width="1000" height="720" loading="lazy">
-          <div class="work-card-body"><p class="mini-label">03 / SERVERLESS SOLUTIONS</p><h3>Slack data migration</h3><p>Developed a serverless Slack data migration solution using AWS Lambda, Amazon S3, and DynamoDB.</p><details><summary>View scope <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Combined serverless compute and AWS storage services for the migration solution. Detailed data flows and implementation artifacts can be added when available for public sharing.</p></div></details><p class="stack">Lambda · S3 · DynamoDB</p></div>
-        </article>
-        <article class="work-card">
-          <!-- IMAGE: Replace with assets/security-automation.webp. -->
-          <img src="assets/security.svg" alt="Illustration grouping VPC networking and Bitbucket pipeline security responsibilities" width="1000" height="720" loading="lazy">
-          <div class="work-card-body"><p class="mini-label">04 / INFRASTRUCTURE &amp; SECURITY</p><h3>Network design &amp; pipeline security</h3><p>Designed VPC architecture with public/private subnets, a NAT gateway, and a bastion host.</p><details><summary>View scope <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Alongside network design, implemented DevSecOps practices in Bitbucket Pipelines: dependency scanning, secret/credential detection in commits, and automated security alerts by email.</p></div></details><p class="stack">VPC · NAT gateway · Bitbucket Pipelines</p></div>
-        </article>
-      </div>
-      <aside class="assessment-note" aria-labelledby="assessment-title">
-        <div><p class="mini-label">ADDITIONAL ARCHITECTURE WORK · INTERVIEW ASSESSMENT</p><h3 id="assessment-title">From requirements to a solution proposal</h3></div>
-        <details><summary>Explore the assessment <span aria-hidden="true">+</span></summary><div class="detail-body"><p>Prepared an AWS architecture proposal considering requirements, security, high availability, scalability, and cost. Used AWS Pricing Calculator estimates and an executive presentation to explain design trade-offs in a technical interview.</p><p>This was recruitment assessment work, separate from my professional deployments. The original proposal and diagram are not yet included here.</p></div></details>
-      </aside>
-    </section>
-    <section id="skills" class="section container skills-section" aria-labelledby="skills-title">
-      <div><p class="eyebrow">04 / TECHNICAL CAPABILITIES</p><h2 id="skills-title">From solution design<br> to day-to-day operations.</h2><p>Tools and capabilities drawn from my professional experience, CV, and architecture assessment work.</p></div>
-      <div class="skill-groups">
-        <div><h3>AWS &amp; solution architecture</h3><p>EC2 · ECS / Fargate · Lambda · IAM · VPC · S3 · API Gateway · ECR · DynamoDB · Requirements analysis · Architecture trade-offs · AWS Pricing Calculator</p></div>
-        <div><h3>DevOps, containers &amp; Infrastructure as Code</h3><p>Terraform · Docker · Docker Compose · GitHub Actions · Bitbucket Pipelines · Deployment automation · Dependency and secret scanning</p></div>
-        <div><h3>Monitoring &amp; observability</h3><p>Prometheus · Grafana · Alertmanager · CloudWatch · cAdvisor · Node Exporter · Portainer · Stress testing</p></div>
-        <div><h3>Cloud-native foundations</h3><p>Kubernetes and cloud-native concepts supported by KCNA certification.</p></div>
-        <div><h3>Collaboration &amp; communication</h3><p>Git · GitHub · Bitbucket · Technical proposals · Presentations · Teaching &amp; mentoring · Problem-solving · Attention to detail · Teamwork · Initiative &amp; creativity</p></div>
-      </div>
-    </section>
-    <section id="credentials" class="section credentials-section" aria-labelledby="credentials-title">
-      <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">05 / CERTIFICATIONS &amp; COURSES</p><h2 id="credentials-title">AWS depth.<br> Cloud-native breadth.</h2></div><p>Three certifications and five courses, spanning cloud architecture, DevOps, professional development, and AI literacy.</p></div>
-        <h3 class="subsection-title">Professional certifications <span>03</span></h3>
-        <div class="cert-grid">
-          <!-- CERTIFICATION: Duplicate one article to add a credential. Replace its badge image, title, and issuer URL. Keep courses in the separate course-grid below. See ASSET-SOURCES.md for image provenance. -->
-          <article class="cert-card">
-            <img src="assets/aws-saa.png" alt="AWS Certified Solutions Architect Associate badge" width="100" height="100" loading="lazy">
-            <div><p class="mini-label">AWS</p><h3>AWS Certified Solutions Architect – Associate</h3><p>Cloud solution architecture</p><a class="text-link" href="https://www.credly.com/badges/90385bc4-7c8d-4100-8a9e-9cd18862b5d8/public_url">View credential ↗</a></div>
-          </article>
-          <article class="cert-card">
-            <img src="assets/kcna.png" alt="Kubernetes and Cloud Native Associate badge issued by The Linux Foundation" width="100" height="100" loading="lazy">
-            <div><p class="mini-label">THE LINUX FOUNDATION</p><h3>Kubernetes and Cloud Native Associate</h3><p>Kubernetes &amp; cloud-native foundations</p><a class="text-link" href="https://www.credly.com/badges/3b5f9f39-d350-4889-b589-dc34d38919b1/public_url">View credential ↗</a></div>
-          </article>
-          <article class="cert-card">
-            <img src="assets/aws-cp.png" alt="AWS Certified Cloud Practitioner badge" width="100" height="100" loading="lazy">
-            <div><p class="mini-label">AWS</p><h3>AWS Certified Cloud Practitioner</h3><p>Cloud fundamentals</p><a class="text-link" href="https://www.credly.com/badges/8605c7ec-0410-4aa9-97f1-42758e931f5c/public_url">View credential ↗</a></div>
-          </article>
-        </div>
-        <div id="courses" class="courses-block">
-          <div class="section-heading"><div><h3 class="subsection-title">Courses &amp; professional development <span>05</span></h3></div><p>Learning across technology and professional practice. Provider logos identify the course organisation; badges link to the corresponding credential.</p></div>
-          <div class="course-grid">
-            <!-- COURSES: Each course has room for a badge or provider logo and evidence link. Provider logos are not completion certificates. Duplicate a course-card for future learning; update the displayed count above. Years are included only where supplied in the CV. -->
-            <article class="course-card"><img src="assets/alx-logo.png" alt="ALX course provider logo" width="100" height="100" loading="lazy"><div><p class="mini-label">ALX AFRICA · 2025</p><h4>Professional Development Skills</h4><!-- Add a direct course certificate link here when available. --></div></article>
-            <article class="course-card"><span class="provider-text" aria-hidden="true">ST<span>TRAINING</span></span><div><p class="mini-label">SOLAVISETECH · 2024</p><h4>AWS and DevOps Engineering</h4><!-- Add a direct course certificate link here when available. --></div></article>
-            <article class="course-card"><img src="assets/alx-logo.png" alt="ALX course provider logo" width="100" height="100" loading="lazy"><div><p class="mini-label">ALX AFRICA · 2025</p><h4>ALX Cloud Practitioner Program</h4><!-- Add a direct course certificate link here when available. --></div></article>
-            <article class="course-card"><img src="assets/ibm-ai.png" alt="IBM SkillsBuild AI Literacy badge" width="100" height="100" loading="lazy"><div><p class="mini-label">IBM</p><h4>AI Literacy</h4><a class="text-link" href="https://www.credly.com/badges/357aa9a7-975e-46e5-9511-472e9f0c6ff8/public_url">View course badge ↗</a></div></article>
-            <article class="course-card"><img src="assets/atlassian-logo.svg" alt="Atlassian course provider logo" width="100" height="100" loading="lazy"><div><p class="mini-label">ATLASSIAN · 2024</p><h4>Cloud Migration Technical Delivery</h4><!-- Add a direct course certificate link here when available. --></div></article>
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-light" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <a class="pill" href="#experience"><span class="dot" aria-hidden="true"></span>Solutions Architect at ALLUVIUM<span class="pill-arrow" aria-hidden="true">→</span></a>
+          <h1 id="hero-title" class="display"><span>Wisdom</span> <span>David</span></h1>
+          <p class="roles">Solutions Architect<i aria-hidden="true">/</i>AWS &amp; DevOps<i aria-hidden="true">/</i>QA Automation</p>
+          <p class="lead">I turn business requirements into cloud designs, automate how they're delivered, and build the checks that prove they work. Based in Ekiti, Nigeria.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="#work">View my work</a>
+            <a class="btn btn-glass" href="mailto:wisdom.david.tech@gmail.com">Email me</a>
           </div>
-          <p class="brand-note">ALX branding identifies my learning history and does not imply endorsement or partnership.</p>
+        </div>
+
+        <!-- A cloud stack in glass: network, compute, data, delivery, observe and test -->
+        <div class="stage" aria-hidden="true">
+          <div class="stage-floor"></div>
+          <div class="scene">
+            <div class="stack">
+              <div class="plate box" style="--i:0">
+                <span class="plate-label">01 Network</span>
+                <i class="blk box" style="--x:12%;--y:30%"><b>VPC</b></i>
+                <i class="blk box" style="--x:56%;--y:30%"><b>NAT</b></i>
+                <i class="blk box" style="--x:12%;--y:64%"><b>Subnets</b></i>
+              </div>
+              <div class="plate box" style="--i:1">
+                <span class="plate-label">02 Compute</span>
+                <i class="blk box" style="--x:12%;--y:30%"><b>Fargate</b></i>
+                <i class="blk box" style="--x:56%;--y:30%"><b>Lambda</b></i>
+                <i class="blk box" style="--x:56%;--y:64%"><b>EC2</b></i>
+              </div>
+              <div class="plate box" style="--i:2">
+                <span class="plate-label">03 Data</span>
+                <i class="blk box" style="--x:12%;--y:30%"><b>S3</b></i>
+                <i class="blk box" style="--x:56%;--y:30%"><b>DynamoDB</b></i>
+                <i class="blk box" style="--x:12%;--y:64%"><b>ECR</b></i>
+              </div>
+              <div class="plate box" style="--i:3">
+                <span class="plate-label">04 Delivery</span>
+                <i class="blk box" style="--x:12%;--y:30%"><b>Terraform</b></i>
+                <i class="blk box" style="--x:56%;--y:30%"><b>Actions</b></i>
+                <i class="blk box" style="--x:56%;--y:64%"><b>Scans</b></i>
+              </div>
+              <div class="plate plate-top box" style="--i:4">
+                <span class="plate-label">05 Observe &amp; test</span>
+                <i class="blk box" style="--x:12%;--y:30%"><b>Prometheus</b></i>
+                <i class="blk box" style="--x:56%;--y:30%"><b>Grafana</b></i>
+                <i class="blk box blk-wip" style="--x:12%;--y:64%"><b>Playwright</b></i>
+              </div>
+            </div>
+          </div>
+          <p class="stage-note">My cloud stack, layer by layer<span class="drag-hint"> · drag to turn</span></p>
+        </div>
+      </div>
+
+      <div class="wrap tools">
+        <p>Tools I build with</p>
+        <ul>
+          <li>AWS</li><li>Terraform</li><li>ECS Fargate</li><li>Lambda</li><li>GitHub Actions</li><li>Bitbucket Pipelines</li><li>Docker</li><li>Prometheus</li><li>Grafana</li><li>Playwright</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about">
+          <figure class="portrait reveal">
+            <img src="assets/profile.jpg" alt="Portrait of Wisdom David" width="560" height="640">
+          </figure>
+          <div class="about-copy">
+            <p class="kicker reveal">About</p>
+            <h2 id="about-title" class="h2 reveal">Designs that come with the delivery already thought through.</h2>
+            <p class="body reveal">I started on the engineering side, building AWS infrastructure, deployment pipelines and monitoring, before moving into solutions architecture. So when I design a system, I'm also thinking about how it gets deployed, secured and kept running. The next layer I'm adding is test automation that runs inside those same pipelines.</p>
+          </div>
+        </div>
+
+        <div class="features">
+          <article class="card feature reveal">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 8l-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+            <h3>Solutions architecture</h3>
+            <p>Requirements gathered in client meetings, turned into technical designs, Lucidchart diagrams and cost estimates, and presented with their trade-offs to technical and executive stakeholders.</p>
+          </article>
+          <article class="card feature reveal">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a4 4 0 0 1 7-2.6l2 2.6 2 2.6A4 4 0 1 0 15 9"/><path d="M11 14.6A4 4 0 1 1 9 9"/></svg>
+            <h3>AWS and DevOps</h3>
+            <p>Infrastructure as code, containers on ECS Fargate, CI/CD on GitHub Actions and Bitbucket Pipelines, serverless on Lambda, S3 and DynamoDB.</p>
+          </article>
+          <article class="card feature reveal">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 10 4-1.7 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3>Quality and reliability</h3>
+            <p>Alert thresholds stress-tested, security scans on every commit, and QA automation in progress: test case design, Playwright, Pytest and API testing.</p>
+          </article>
+        </div>
+
+        <ul class="stats" aria-label="Highlights">
+          <li class="reveal"><b>3</b><span>Cloud certifications</span><small>AWS SA Associate, AWS Cloud Practitioner, KCNA</small></li>
+          <li class="reveal"><b>2.5<em>yrs</em></b><span>At ALLUVIUM</span><small>DevOps engineer to Solutions Architect</small></li>
+          <li class="reveal"><b>~80<em>%</em></b><span>A1 in WAEC</span><small>Of the students I taught during NYSC</small></li>
+          <li class="reveal"><b>2<em>nd</em></b><span>At RoboCodeFest</span><small>With the student robotics team I co-led</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <p class="kicker reveal">Selected work</p>
+        <h2 id="work-title" class="h2 reveal">Designed, shipped and tested.</h2>
+
+        <article class="card case reveal" aria-labelledby="case-title">
+          <div class="case-copy">
+            <p class="meta"><span class="dot" aria-hidden="true"></span>Live for the October 2026 launch</p>
+            <h3 id="case-title">24/7 AI shopping and support assistant for USA Volleyball's official online store</h3>
+            <p>As Solutions Architect at ALLUVIUM, I designed the assistant on Atlassian Customer Service Management, with a Rovo AI agent, Confluence, Jira automation and the Shopify Catalog MCP.</p>
+            <dl class="notes">
+              <div><dt>Handoff, by design</dt><dd>When the AI can't settle an order question, it becomes a tracked support request with the full chat transcript, an instant team alert and a response-time target.</dd></div>
+              <div><dt>Launch-ready</dt><dd>Issues from the client's pre-launch testing, including outdated links and misleading "live agent" wording, were fixed and retested within a day.</dd></div>
+            </dl>
+            <ul class="chips" aria-label="Built with"><li>Atlassian CSM</li><li>Rovo AI agent</li><li>Confluence</li><li>Jira automation</li><li>Shopify Catalog MCP</li></ul>
+          </div>
+          <figure class="diagram diagram-flow">
+            <svg viewBox="0 0 440 300" role="img" aria-labelledby="flow-title">
+              <title id="flow-title">A shopper's question goes to the AI agent, which uses the product catalog and knowledge base, and hands order questions to a tracked support request that alerts the team.</title>
+              <defs>
+                <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10" fill="none" stroke="currentColor" stroke-width="1.4"/></marker>
+              </defs>
+              <g class="sk">
+                <rect x="6" y="28" width="124" height="48" rx="8"/>
+                <rect x="168" y="28" width="118" height="48" rx="8" class="hi"/>
+                <rect x="314" y="10" width="124" height="34" rx="8" class="dashed"/>
+                <rect x="314" y="62" width="124" height="34" rx="8" class="dashed"/>
+                <rect x="146" y="150" width="162" height="52" rx="8"/>
+                <rect x="168" y="238" width="118" height="46" rx="8"/>
+                <rect x="6" y="238" width="124" height="46" rx="8"/>
+                <path class="draw" d="M130 52 H166" marker-end="url(#arw)"/>
+                <path class="draw" d="M286 46 L312 32" marker-end="url(#arw)"/>
+                <path class="draw" d="M286 60 L312 74" marker-end="url(#arw)"/>
+                <path class="draw" d="M227 76 V148" marker-end="url(#arw)"/>
+                <path class="draw" d="M227 202 V236" marker-end="url(#arw)"/>
+                <path class="draw" d="M168 261 H132" marker-end="url(#arw)"/>
+                <path id="flow-path" class="route" d="M130 52 H166 M227 76 V148 M227 202 V236 M168 261 H132"/>
+              </g>
+              <g class="sk-text">
+                <text x="68" y="49">Shopper</text><text x="68" y="64" class="sub">24/7, on the store</text>
+                <text x="227" y="49">Rovo AI agent</text><text x="227" y="64" class="sub">answers first</text>
+                <text x="376" y="31" class="sub">Shopify Catalog MCP</text>
+                <text x="376" y="83" class="sub">Confluence knowledge</text>
+                <text x="227" y="172">Handoff</text><text x="227" y="188" class="sub">order question → request</text>
+                <text x="227" y="258">Jira / CSM</text><text x="227" y="273" class="sub">+ full transcript</text>
+                <text x="68" y="258">Team alert</text><text x="68" y="273" class="sub">response-time target</text>
+                <text x="322" y="118" class="tiny">if the AI can't settle it</text>
+              </g>
+              <circle class="packet" r="4">
+                <animateMotion dur="5.5s" repeatCount="indefinite"><mpath href="#flow-path"/></animateMotion>
+              </circle>
+            </svg>
+          </figure>
+        </article>
+
+        <div class="projects">
+          <article class="card project reveal" aria-labelledby="p1">
+            <figure class="diagram">
+              <svg viewBox="0 0 400 190" role="img" aria-labelledby="p1-svg"><title id="p1-svg">GitHub Actions builds an image into Amazon ECR, deployed to ECS Fargate, with Terraform provisioning the infrastructure.</title>
+                <g class="sk">
+                  <rect x="14" y="30" width="104" height="46" rx="8"/><rect x="148" y="30" width="104" height="46" rx="8"/><rect x="282" y="30" width="104" height="46" rx="8" class="hi"/>
+                  <rect x="120" y="128" width="160" height="42" rx="8" class="dashed"/>
+                  <path class="draw" d="M118 53 H146" marker-end="url(#arw)"/><path class="draw" d="M252 53 H280" marker-end="url(#arw)"/>
+                  <path class="draw dashed" d="M200 128 V100 H334 V78" marker-end="url(#arw)"/>
+                </g>
+                <g class="sk-text"><text x="66" y="51">GitHub</text><text x="66" y="65" class="sub">Actions</text><text x="200" y="51">Amazon ECR</text><text x="200" y="65" class="sub">images</text><text x="334" y="51">ECS Fargate</text><text x="334" y="65" class="sub">containers</text><text x="200" y="146">Terraform</text><text x="200" y="160" class="sub">infrastructure as code</text></g>
+              </svg>
+            </figure>
+            <p class="meta">ALLUVIUM · DevOps</p>
+            <h3 id="p1">Automated container delivery</h3>
+            <p>Automated deployments to AWS ECS Fargate with Terraform, Amazon ECR and GitHub Actions, reducing manual deployment effort.</p>
+          </article>
+
+          <article class="card project reveal" aria-labelledby="p2">
+            <figure class="diagram">
+              <svg viewBox="0 0 400 190" role="img" aria-labelledby="p2-svg"><title id="p2-svg">On an EC2 host, cAdvisor and Node Exporter feed Prometheus, which feeds Grafana and Alertmanager; a stress test loads the host to validate alert thresholds.</title>
+                <g class="sk">
+                  <rect x="10" y="14" width="250" height="162" rx="10" class="dashed"/>
+                  <rect x="24" y="40" width="96" height="38" rx="8"/><rect x="24" y="112" width="96" height="38" rx="8"/>
+                  <rect x="150" y="74" width="96" height="40" rx="8" class="hi"/>
+                  <rect x="290" y="34" width="96" height="38" rx="8"/><rect x="290" y="118" width="96" height="38" rx="8"/>
+                  <path class="draw" d="M120 59 L148 84" marker-end="url(#arw)"/><path class="draw" d="M120 131 L148 104" marker-end="url(#arw)"/>
+                  <path class="draw" d="M246 86 L288 55" marker-end="url(#arw)"/><path class="draw" d="M246 102 L288 135" marker-end="url(#arw)"/>
+                </g>
+                <g class="sk-text"><text x="135" y="30" class="tiny">EC2 · Docker Compose</text><text x="72" y="63">cAdvisor</text><text x="72" y="135">Node exporter</text><text x="198" y="98">Prometheus</text><text x="338" y="57">Grafana</text><text x="338" y="141">Alertmanager</text><text x="198" y="166" class="sig">stress test</text></g>
+              </svg>
+            </figure>
+            <p class="meta">ALLUVIUM · Reliability</p>
+            <h3 id="p2">A monitoring stack, stress-tested</h3>
+            <p>Deployed Prometheus, Grafana, cAdvisor, Node Exporter and Alertmanager on AWS EC2 with Docker Compose, then stress-tested it to validate the alert thresholds.</p>
+          </article>
+
+          <article class="card project reveal" aria-labelledby="p3">
+            <figure class="diagram">
+              <svg viewBox="0 0 400 190" role="img" aria-labelledby="p3-svg"><title id="p3-svg">Slack data flows through AWS Lambda into S3 and DynamoDB, inside a VPC with public and private subnets, a NAT gateway and a bastion host.</title>
+                <g class="sk">
+                  <rect x="14" y="62" width="80" height="40" rx="8"/><rect x="132" y="62" width="96" height="40" rx="8" class="hi"/>
+                  <rect x="270" y="24" width="116" height="38" rx="8"/><rect x="270" y="102" width="116" height="38" rx="8"/>
+                  <path class="draw" d="M94 82 H130" marker-end="url(#arw)"/><path class="draw" d="M228 76 L268 46" marker-end="url(#arw)"/><path class="draw" d="M228 88 L268 118" marker-end="url(#arw)"/>
+                  <rect x="8" y="150" width="384" height="32" rx="8" class="dashed"/>
+                </g>
+                <g class="sk-text"><text x="54" y="86">Slack</text><text x="180" y="86">Lambda</text><text x="328" y="47">S3</text><text x="328" y="125">DynamoDB</text><text x="200" y="170" class="tiny">VPC · public + private subnets · NAT gateway · bastion host</text></g>
+              </svg>
+            </figure>
+            <p class="meta">ALLUVIUM · Serverless</p>
+            <h3 id="p3">Slack data migration and a secure VPC</h3>
+            <p>Developed a serverless Slack data migration with AWS Lambda, S3 and DynamoDB, and designed a VPC with public and private subnets, a NAT gateway and a bastion host.</p>
+          </article>
+
+          <article class="card project reveal" aria-labelledby="p4">
+            <figure class="diagram">
+              <svg viewBox="0 0 400 190" role="img" aria-labelledby="p4-svg"><title id="p4-svg">Every commit runs through Bitbucket Pipelines with dependency scanning and secret detection; problems trigger an automated email alert.</title>
+                <g class="sk">
+                  <rect x="12" y="66" width="76" height="40" rx="8"/>
+                  <rect x="118" y="22" width="150" height="128" rx="10" class="dashed"/>
+                  <rect x="132" y="46" width="122" height="34" rx="8"/><rect x="132" y="96" width="122" height="34" rx="8"/>
+                  <rect x="300" y="30" width="88" height="38" rx="8"/><rect x="300" y="104" width="88" height="38" rx="8" class="sig-box"/>
+                  <path class="draw" d="M88 86 H116" marker-end="url(#arw)"/><path class="draw" d="M268 66 L298 50" marker-end="url(#arw)"/><path class="draw sig-line" d="M268 106 L298 122" marker-end="url(#arw)"/>
+                </g>
+                <g class="sk-text"><text x="50" y="90">Commit</text><text x="193" y="38" class="tiny">Bitbucket Pipelines</text><text x="193" y="67">Dependency scan</text><text x="193" y="117">Secret scan</text><text x="344" y="53">✓ Pass</text><text x="344" y="127" class="sig">Email alert</text></g>
+              </svg>
+            </figure>
+            <p class="meta">ALLUVIUM · DevSecOps</p>
+            <h3 id="p4">Security checks on every commit</h3>
+            <p>Built dependency scanning, secret and credential detection, and automated email security alerts into Bitbucket Pipelines.</p>
+          </article>
+        </div>
+
+        <article class="card assessment reveal" aria-labelledby="p5">
+          <div>
+            <p class="meta">Technical assessment case study</p>
+            <h3 id="p5">AWS architecture proposal for a real-world business case</h3>
+            <p>Designed an AWS architecture covering requirements, security, high availability, scalability and cost, diagrammed in Lucidchart. Produced cost estimates with the AWS Pricing Calculator and presented the proposal to an executive audience.</p>
+          </div>
+          <span class="status status-ok"><span class="dot" aria-hidden="true"></span>Passed</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <p class="kicker reveal">Experience</p>
+        <h2 id="exp-title" class="h2 reveal">Where I've been building.</h2>
+        <ol class="timeline">
+          <li class="role current reveal">
+            <div class="when"><span>Jan 2026 – Present</span><em><span class="dot" aria-hidden="true"></span>Current</em></div>
+            <div class="what">
+              <h3>Solutions Architect</h3>
+              <p class="org">ALLUVIUM</p>
+              <ul>
+                <li>Gather requirements in client meetings and turn them into technical designs, Lucidchart architecture diagrams and cost estimates.</li>
+                <li>Designed the 24/7 AI shopping and support assistant for USA Volleyball's official online store, live for the October 2026 launch.</li>
+                <li>Designed the AI-to-human handoff: tracked support requests with the full chat transcript, instant team alerts and response-time targets.</li>
+                <li>Fixed and retested issues from the client's pre-launch testing within a day.</li>
+                <li>Present designs and trade-offs to technical and executive stakeholders.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="when"><span>Jun 2024 – Dec 2025</span></div>
+            <div class="what">
+              <h3>AWS Cloud/DevOps Engineer</h3>
+              <p class="org">ALLUVIUM</p>
+              <ul>
+                <li>Built DevSecOps checks into Bitbucket Pipelines: dependency scanning, secret and credential detection on every commit, and automated email security alerts.</li>
+                <li>Deployed a containerised monitoring stack on AWS EC2 with Docker Compose, then stress-tested it to validate alert thresholds and improve reliability.</li>
+                <li>Automated container deployments to AWS ECS Fargate with Terraform, Amazon ECR and GitHub Actions.</li>
+                <li>Developed a serverless Slack data migration (Lambda, S3, DynamoDB) and designed a secure VPC with public and private subnets, a NAT gateway and a bastion host.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="when"><span>2023 – 2024</span></div>
+            <div class="what">
+              <h3>ICT Instructor, NYSC</h3>
+              <p class="org">Tinuola International College</p>
+              <ul>
+                <li>Taught Computer Studies to senior secondary students; about 80% achieved A1 in WAEC Computer Studies.</li>
+                <li>Wrote lesson notes, practice questions and assessments to check understanding and prepare students for exams.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="when"><span>2022 – 2023</span></div>
+            <div class="what">
+              <h3>Robotics Mentor</h3>
+              <p class="org">EduPoint</p>
+              <ul>
+                <li>Taught robotics and coding with Arduino, microcontrollers and sensors through hands-on projects.</li>
+                <li>Co-led a student team through the design and testing of an automated waste management system, placing 2nd at the EduPoint RoboCodeFest competition.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+        <p class="edu reveal"><span>Education</span>OND and HND, Computer Science · Yaba College of Technology</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="kicker reveal">Skills</p>
+        <h2 id="skills-title" class="h2 reveal">The toolkit.</h2>
+        <div class="skills">
+          <article class="card skill reveal">
+            <h3>Cloud and architecture</h3>
+            <ul class="chips"><li>EC2</li><li>Lambda</li><li>ECS</li><li>IAM</li><li>VPC</li><li>S3</li><li>API Gateway</li><li>DynamoDB</li><li>ECR</li><li>Solutions design</li><li>AWS Pricing Calculator</li><li>Lucidchart</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>CI/CD and DevOps</h3>
+            <ul class="chips"><li>GitHub Actions</li><li>Bitbucket Pipelines</li><li>Git</li><li>Docker</li><li>Docker Compose</li><li>Terraform (working knowledge)</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Quality and reliability</h3>
+            <ul class="chips"><li>Stress testing</li><li>Alert threshold validation</li><li>Dependency and secret scanning in CI/CD</li><li>Prometheus</li><li>Grafana</li><li>CloudWatch</li></ul>
+          </article>
+          <article class="card skill skill-wip reveal">
+            <h3>QA automation <span class="status status-wip"><span class="dot" aria-hidden="true"></span>In progress</span></h3>
+            <ul class="chips"><li>Test case design</li><li>Playwright</li><li>Pytest</li><li>API testing with Postman</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Languages</h3>
+            <ul class="chips"><li>Python (working knowledge, scripting)</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Working style</h3>
+            <ul class="chips"><li>Problem-solving</li><li>Written and verbal communication</li><li>Initiative and creativity</li><li>Attention to detail</li><li>Collaboration and teamwork</li></ul>
+          </article>
         </div>
       </div>
     </section>
-    <section id="experience" class="section container experience" aria-labelledby="experience-title">
-      <div><p class="eyebrow">06 / EXPERIENCE &amp; EDUCATION</p><h2 id="experience-title">Engineering experience.<br> A foundation in teaching.</h2><div class="education-block"><p class="mini-label">EDUCATION</p><h3>OND &amp; HND, Computer Science</h3><p>Yaba College of Technology</p></div></div>
-      <!-- EXPERIENCE: Preserve the actual job titles from your CV. Add new roles as timeline articles; update Present when a role ends. -->
-      <div class="timeline">
-        <article><p class="mini-label">2024 – PRESENT · ALLUVIUM</p><h3>AWS Cloud/DevOps Engineer</h3><p>Design and deploy AWS infrastructure, automate container delivery, and implement monitoring and security checks.</p><ul><li>Automated ECS Fargate deployments with Terraform, ECR, and GitHub Actions.</li><li>Built a containerized monitoring stack, Grafana dashboards, and Alertmanager rules; validated thresholds through stress testing.</li><li>Developed a serverless Slack data migration solution with Lambda, S3, and DynamoDB.</li><li>Designed VPC networking and implemented dependency scanning, secret detection, and email alerts in Bitbucket Pipelines.</li></ul></article>
-        <article><p class="mini-label">2023 – 2024 · TINUOLA INTERNATIONAL COLLEGE</p><h3>ICT Instructor | NYSC</h3><p>Taught Computer Studies to senior secondary students and prepared them for WAEC through structured lessons, practical exercises, revision materials, and continuous assessment.</p><p class="experience-outcome">Contributed to approximately 80% of students achieving A1 in Computer Studies.</p></article>
-        <article><p class="mini-label">2022 – 2023 · EDUPOINT</p><h3>Robotics Mentor</h3><p>Taught robotics and coding with Arduino, microcontrollers, sensors, automation, and basic electronics. Coached students through prototype design, testing, and presentation for RoboCodeFest.</p><p class="experience-outcome">Co-led an automated waste management project that achieved 2nd place in the competition.</p></article>
+
+    <!-- Credentials -->
+    <section class="section" id="credentials" aria-labelledby="cred-title">
+      <div class="wrap">
+        <p class="kicker reveal">Credentials</p>
+        <h2 id="cred-title" class="h2 reveal">Certified, and still learning.</h2>
+        <div class="certs">
+          <a class="card cert reveal" href="https://www.credly.com/badges/90385bc4-7c8d-4100-8a9e-9cd18862b5d8/public_url" rel="noopener">
+            <span class="badge"><img src="assets/aws-saa.png" alt="" width="120" height="120" loading="lazy"></span>
+            <h3>AWS Certified Solutions Architect – Associate</h3>
+            <p>Amazon Web Services</p>
+            <span class="cert-link">View credential <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="card cert reveal" href="https://www.credly.com/badges/3b5f9f39-d350-4889-b589-dc34d38919b1/public_url" rel="noopener">
+            <span class="badge"><img src="assets/kcna.png" alt="" width="120" height="120" loading="lazy"></span>
+            <h3>KCNA: Kubernetes and Cloud Native Associate</h3>
+            <p>The Linux Foundation</p>
+            <span class="cert-link">View credential <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="card cert reveal" href="https://www.credly.com/badges/8605c7ec-0410-4aa9-97f1-42758e931f5c/public_url" rel="noopener">
+            <span class="badge"><img src="assets/aws-cp.png" alt="" width="120" height="120" loading="lazy"></span>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p>Amazon Web Services</p>
+            <span class="cert-link">View credential <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="card cert cert-pending reveal">
+            <span class="badge badge-empty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>Anthropic Claude Certifications: Architect and Developer</h3>
+            <p>Foundations and Professional exams, Dec 2026 – Jan 2027</p>
+            <span class="status status-wip"><span class="dot" aria-hidden="true"></span>Scheduled</span>
+          </div>
+        </div>
+
+        <div class="courses reveal">
+          <h3>Courses</h3>
+          <ul>
+            <li><span>Professional Development Skills</span><span>ALX Africa · 2025</span></li>
+            <li><span>ALX Cloud Practitioner Program</span><span>ALX Africa · 2025</span></li>
+            <li><span>AWS and DevOps Engineering</span><span>SolaviseTech · 2024</span></li>
+            <li><span>Cloud Migration Technical Delivery</span><span>Atlassian · 2024</span></li>
+            <li><span>AI Literacy</span><span>IBM · <a href="https://www.credly.com/badges/357aa9a7-975e-46e5-9511-472e9f0c6ff8/public_url" rel="noopener">badge ↗</a></span></li>
+          </ul>
+          <p class="fine">ALX branding identifies my learning history and does not imply endorsement or partnership.</p>
+        </div>
       </div>
     </section>
-    <section id="contact" class="contact-section" aria-labelledby="contact-title">
-      <div class="container contact-layout">
-        <div><p class="eyebrow">07 / LET’S CONNECT</p><h2 id="contact-title">Let’s talk<br><span>solutions.</span></h2><p>For AWS solutions architecture, cloud engineering, and DevOps opportunities. Based in Lagos, Nigeria.</p><a class="email-link" href="mailto:wisdom.david.tech@gmail.com">wisdom.david.tech@gmail.com <span aria-hidden="true">↗</span></a></div>
-        <div class="contact-card"><h3>Experience behind the architecture.</h3><p>Explore my professional experience, technical skills, certifications, and courses in my CV.</p>
-          <!-- CV: The public CV omits private referee details from the supplied 7 October 2026 PDF. Replace assets/wisdom-david-cv.pdf to update the download. -->
-          <a class="button light" href="assets/wisdom-david-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a><p class="small-note">PDF · Updated 7 October 2026</p>
-          <!-- SOCIAL: After changing your LinkedIn URL, update both copies in this file. GitHub is the authenticated account confirmed in this chat. -->
-          <div class="contact-socials"><a href="https://www.linkedin.com/in/wisdom-david-a96471435/">LinkedIn ↗</a><a href="https://github.com/wisdomdavidtech">GitHub ↗</a></div>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-light" aria-hidden="true"></div>
+      <div class="wrap contact-in">
+        <p class="kicker reveal">Contact</p>
+        <h2 id="contact-title" class="display-2 reveal">Let's build<br>the next one.</h2>
+        <p class="body reveal">Open to solutions architecture, cloud and DevOps, and QA automation roles. Email is the fastest way to reach me.</p>
+        <a class="mail reveal" href="mailto:wisdom.david.tech@gmail.com">wisdom.david.tech@gmail.com</a>
+        <div class="actions reveal">
+          <a class="btn btn-glass" href="https://www.linkedin.com/in/wisdomdavidtech/" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-glass" href="https://github.com/wisdomdavidtech" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-glass" href="assets/wisdom-david-cv.pdf" download>Download CV</a>
         </div>
+        <p class="fine reveal">Ekiti, Nigeria · References available on request</p>
       </div>
     </section>
   </main>
-  <footer class="container footer"><a class="wordmark" href="#"><span class="monogram">wd<span>.</span></span><span>Wisdom David</span></a><p>AWS Solutions Architect · Cloud &amp; DevOps Engineer</p><a href="#main">Back to top ↑</a></footer>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© <span id="year">2026</span> Wisdom David</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
