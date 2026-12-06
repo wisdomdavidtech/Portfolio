@@ -270,8 +270,7 @@ main { overflow-x: clip; }
 }
 .display span,
 .h2,
-.display-2,
-.stats b {
+.display-2 {
   background: linear-gradient(180deg, #fafafa 25%, #8a8a8a 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -531,21 +530,6 @@ main { overflow-x: clip; }
 .feature h3 { margin: 1.2rem 0 .5rem; font: 500 1.08rem/1.3 var(--sans); letter-spacing: -.01em; }
 .feature p { color: var(--text-2); font-size: .95rem; }
 
-.stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: clamp(3rem, 6vw, 4rem) 0 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.stats li { padding: 1.8rem 1.5rem; border-left: 1px solid var(--line); }
-.stats li:first-child { border-left: 0; padding-left: 0; }
-.stats b { display: inline-block; font: 400 clamp(3rem, 5vw, 4rem)/1 var(--serif); padding-bottom: .05em; }
-.stats em { margin-left: .08em; font-size: .5em; font-style: italic; }
-.stats span { display: block; margin-top: .7rem; font-weight: 500; }
-.stats small { display: block; margin-top: .25rem; color: var(--text-3); font-size: .875rem; line-height: 1.45; }
 
 /* ---------- Work ---------- */
 .case {
@@ -811,14 +795,11 @@ a.cert:hover .cert-link { color: var(--text); }
   .js .features .reveal:nth-child(2),
   .js .projects .reveal:nth-child(2),
   .js .skills .reveal:nth-child(3n + 2),
-  .js .certs .reveal:nth-child(2),
-  .js .stats .reveal:nth-child(2) { transition-delay: .08s, .08s, .08s, 0s, 0s; }
+  .js .certs .reveal:nth-child(2) { transition-delay: .08s, .08s, .08s, 0s, 0s; }
   .js .features .reveal:nth-child(3),
   .js .skills .reveal:nth-child(3n),
-  .js .certs .reveal:nth-child(3),
-  .js .stats .reveal:nth-child(3) { transition-delay: .16s, .16s, .16s, 0s, 0s; }
-  .js .certs .reveal:nth-child(4),
-  .js .stats .reveal:nth-child(4) { transition-delay: .24s, .24s, .24s, 0s, 0s; }
+  .js .certs .reveal:nth-child(3) { transition-delay: .16s, .16s, .16s, 0s, 0s; }
+  .js .certs .reveal:nth-child(4) { transition-delay: .24s, .24s, .24s, 0s, 0s; }
 
   /* Diagrams draw themselves when they scroll into view */
   .will-draw .drawable {
@@ -871,9 +852,6 @@ a.cert:hover .cert-link { color: var(--text); }
   .about { grid-template-columns: minmax(0, 1fr); }
   .portrait { max-width: 320px; }
   .case { grid-template-columns: minmax(0, 1fr); }
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stats li:nth-child(3) { padding-left: 0; border-left: 0; }
-  .stats li:nth-child(n + 3) { border-top: 1px solid var(--line); }
 }
 
 @media (max-width: 720px) {
@@ -891,10 +869,6 @@ a.cert:hover .cert-link { color: var(--text); }
 @media (max-width: 480px) {
   .nav-end .btn-sm { display: none; }
   .display { font-size: clamp(3.6rem, 19vw, 4.6rem); }
-  .stats { grid-template-columns: minmax(0, 1fr); }
-  .stats li,
-  .stats li:nth-child(3) { padding-left: 0; border-left: 0; }
-  .stats li + li { border-top: 1px solid var(--line); }
   .actions .btn { flex: 1 1 auto; }
 }
 
@@ -919,6 +893,6 @@ a.cert:hover .cert-link { color: var(--text); }
   .contact-light,
   .skip-link { display: none !important; }
   body { background: #fff; color: #111; }
-  .display span, .h2, .display-2, .stats b { background: none; color: #111; }
+  .display span, .h2, .display-2 { background: none; color: #111; }
   .js .reveal { opacity: 1 !important; transform: none !important; filter: none !important; }
 }

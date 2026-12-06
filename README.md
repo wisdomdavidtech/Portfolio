@@ -15,7 +15,7 @@ Project diagrams draw themselves as they scroll into view, and the USA Volleybal
 | Section | Content |
 |---|---|
 | Hero | Name, roles, short introduction, the glass cloud stack, tools |
-| About | Portrait, how I work, three focus areas, highlights in numbers |
+| About | Portrait, how I work, three focus areas |
 | Work | The USA Volleyball AI shopping and support assistant (featured, with its flow diagram), container delivery, the stress-tested monitoring stack, the Slack migration and VPC, DevSecOps checks, and the AWS architecture proposal |
 | Experience | Solutions Architect and AWS Cloud/DevOps Engineer at ALLUVIUM, ICT Instructor (NYSC), Robotics Mentor, education |
 | Skills | Grouped by area, with QA automation marked as in progress |
