@@ -1,8 +1,15 @@
 # Wisdom David · Portfolio
 
-**Live:** https://wisdomdavidtech.github.io/Portfolio/
+**Live:** https://wisdomdavid.pages.dev · https://wisdomdavidtech.github.io/Portfolio/
 
-Personal portfolio for Wisdom David, **Solutions Architect · AWS & DevOps · QA Automation**. A single static page: plain HTML, CSS and a little JavaScript, with no framework and no build step. GitHub Pages serves it straight from the `main` branch.
+Personal portfolio for Wisdom David, **Solutions Architect · AWS & DevOps · QA Automation**. A single static page: plain HTML, CSS and a little JavaScript, with no framework and no build step.
+
+It is published to two hosts from the `main` branch, and every push updates both:
+
+- **Cloudflare Pages** (`wisdomdavid.pages.dev`), connected to this repository through Cloudflare's GitHub app. No build command; the output folder is the repository root.
+- **GitHub Pages** (`wisdomdavidtech.github.io/Portfolio`), served from `main`, root folder.
+
+Two hosts, because some networks block GitHub Pages servers entirely while the rest of GitHub works. The Cloudflare address opens on those networks.
 
 ## The design
 
@@ -50,7 +57,7 @@ Then visit http://localhost:5173.
 - **Text:** everything is in `index.html`, one `<section>` per part of the page.
 - **Colours and fonts:** the tokens are at the top of `styles.css` (`:root`).
 - **The glass stack:** each layer is a `.plate` in the hero, and each part on it is a `.blk` with an `--x` and `--y` position. Speed and angle are at the top of the stack code in `script.js` (`SPIN`, `BASE_RX`, `BASE_GAP`).
-- **CV download:** replace `assets/wisdom-david-cv.pdf` with the public version of the CV (without phone number or references).
+- **CV download:** `assets/wisdom-david-cv.pdf` is the public copy of the CV, with the phone number and the references section removed. When the CV changes, replace it with a new public copy and keep those two out.
 - **Credentials:** each card links to its Credly page. Add one by copying a `.cert` block.
 
 ## Accessibility and performance
