@@ -21,12 +21,12 @@ Project diagrams draw themselves as they scroll into view, and the USA Volleybal
 
 | Section | Content |
 |---|---|
-| Hero | Name, roles, short introduction, the glass cloud stack, tools |
+| Hero | Name, roles, short introduction, the glass cloud stack, and a **Certified** row of badges (AWS Solutions Architect – Associate, KCNA, AWS Cloud Practitioner, and the scheduled Claude certifications) so they are seen first |
+| Courses | Courses and training, including Introduction to AI and LLMs (Cyberiad Labs). The certifications themselves are the badges in the hero, so they are not repeated here |
 | About | Portrait, how I work, three focus areas |
-| Work | The USA Volleyball AI shopping and support assistant (featured, with its flow diagram), container delivery, the stress-tested monitoring stack, the Slack migration and VPC, DevSecOps checks, and the AWS architecture proposal |
-| Experience | Solutions Architect and AWS Cloud/DevOps Engineer at ALLUVIUM, ICT Instructor (NYSC), Robotics Mentor, education |
+| Experience | Solutions Architect and AWS Cloud/DevOps Engineer at ALLUVIUM, ICT Instructor, Robotics Mentor, education |
 | Skills | Grouped by area, with QA automation marked as in progress |
-| Credentials | AWS Solutions Architect – Associate, KCNA, AWS Cloud Practitioner, the scheduled Anthropic certifications, and courses |
+| Work | The USA Volleyball AI shopping and support assistant (featured, with its flow diagram), container delivery, the stress-tested monitoring stack, the Slack migration and VPC, DevSecOps checks, and the AWS architecture proposal |
 | Contact | Email, LinkedIn, GitHub, CV download |
 
 All content comes from the current CV. The phone number and the references section are deliberately not published.
@@ -58,7 +58,7 @@ Then visit http://localhost:5173.
 - **Colours and fonts:** the tokens are at the top of `styles.css` (`:root`).
 - **The glass stack:** each layer is a `.plate` in the hero, and each part on it is a `.blk` with an `--x` and `--y` position. Speed and angle are at the top of the stack code in `script.js` (`SPIN`, `BASE_RX`, `BASE_GAP`).
 - **CV download:** `assets/wisdom-david-cv.pdf` is the public copy of the CV, with the phone number and the references section removed. When the CV changes, replace it with a new public copy and keep those two out.
-- **Credentials:** each card links to its Credly page. Add one by copying a `.cert` block.
+- **Certifications:** each badge in the hero links to its Credly page. Add one by copying an `<li>` in the `.badge-list`. When the Claude exams are passed, swap that tile for the official badge and link.
 
 ## Accessibility and performance
 
